@@ -1,7 +1,5 @@
 ## Hi, I'm Simeon
 
-Product leader. I build products with AI, then take them to market.
-
 I lead product teams, and I run two businesses built with AI.
 
 Response Studios is an AI development studio. We design and ship games and web apps, including Doom Clock, a social deduction game for 9 to 20 players.
