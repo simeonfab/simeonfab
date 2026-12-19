@@ -1,0 +1,43 @@
+## Hi, I'm Simeon
+
+Product leader. I build products with AI, then take them to market.
+
+By day I lead product teams in digital identity and platform products. The rest of the time I build my own businesses, with AI agents doing the engineering and me running them like a product team.
+
+This page holds the open parts: the method I use to run AI engineers, and the prototypes I built along the way. The businesses themselves stay closed source.
+
+### Products I run
+
+| Product | What it does | Link |
+|---|---|---|
+| **Response Careers** | Coaching, courses and an app for professionals whose job search has stalled | [responsecareers.co.uk](https://responsecareers.co.uk) |
+| **Response Studios** | Doom Clock, a social deduction game for 9 to 20 players, plus small web apps | [response.games](https://response.games) |
+| **Resolve** | Turns a messy project into a clear plan. Multi-stage AI with a human in the loop | [resolveos.co.uk](https://resolveos.co.uk) |
+
+Closed source. Ask me for a walkthrough.
+
+### Open methods
+
+| Repo | What you get |
+|---|---|
+| [**resolveos-method**](https://github.com/simeonfab/resolveos-method) | My operating system for AI-built projects: six roles, eight skills, five workflows, templates for tickets, decision logs and completion reports |
+| [**ai-career-skills**](https://github.com/simeonfab/ai-career-skills) | Five Claude skills for a job search: role triage, CV tailoring, cover letters, interview prep and an application tracker |
+
+### Prototypes
+
+| Repo | What it shows |
+|---|---|
+| [**meeting-commitment-checker**](https://github.com/simeonfab/meeting-commitment-checker) | Pulls evidence-backed commitments out of a transcript. Never invents an owner or a deadline. Ships with a labelled eval |
+| [**smartshop**](https://github.com/simeonfab/smartshop) | Offline-first shopping list with accounts, sync queue, owner-only database rules and an Android build |
+| [**quiz-funnel-template**](https://github.com/simeonfab/quiz-funnel-template) | The archetype quiz I use as a lead funnel: scoring, results pages, locked-down response storage |
+| [**checkout**](https://github.com/simeonfab/checkout) | A "leaving home" checklist app. One item at a time, timestamped, works offline |
+
+### How I build
+
+I write the spec, the tickets and the acceptance criteria. AI engineers (Claude Code and Codex) write the code. I review every change against the ticket and keep a decision log so scope stays honest.
+
+### About me
+
+Eight years in product across OneAdvanced, Ocado Group, CDW, SCC and Sopra Steria. Grew an AWS managed-services line from £300k to £12m. Took a 200-service portfolio down to 80 products and lifted margin 40%. Won Microsoft Solution Partner designations in both years at OneAdvanced.
+
+[simeonfab.com](https://simeonfab.com) · [LinkedIn](https://linkedin.com/in/simeonfab)
