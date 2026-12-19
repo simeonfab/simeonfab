@@ -2,7 +2,11 @@
 
 Product leader. I build products with AI, then take them to market.
 
-By day I lead product teams in digital identity and platform products. The rest of the time I build my own businesses, with AI agents doing the engineering and me running them like a product team.
+I lead product teams, and I run two businesses built with AI.
+
+Response Studios is an AI development studio. We design and ship games and web apps, including Doom Clock, a social deduction game for 9 to 20 players.
+
+Response Careers gets stuck job searches moving, through coaching, courses and its own app.
 
 This page holds the open parts: the method I use to run AI engineers, and the prototypes I built along the way. The businesses themselves stay closed source.
 
