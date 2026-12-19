@@ -12,7 +12,7 @@ This page holds the open parts: the method I use to run AI engineers, and the pr
 |---|---|---|
 | **Response Careers** | Coaching, courses and an app for professionals whose job search has stalled | [responsecareers.co.uk](https://responsecareers.co.uk) |
 | **Response Studios** | Doom Clock, a social deduction game for 9 to 20 players, plus small web apps | [response.games](https://response.games) |
-| **Resolve** | Turns a messy project into a clear plan. Multi-stage AI with a human in the loop | [resolveos.co.uk](https://resolveos.co.uk) |
+| **Resolve** | Turns a messy project into a clear plan. Multi-stage AI with a human in the loop | Walkthrough on request |
 
 Closed source. Ask me for a walkthrough.
 
