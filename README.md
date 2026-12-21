@@ -34,6 +34,17 @@ Closed source. Ask me for a walkthrough.
 | [**quiz-funnel-template**](https://github.com/simeonfab/quiz-funnel-template) | The archetype quiz I use as a lead funnel: scoring, results pages, locked-down response storage |
 | [**checkout**](https://github.com/simeonfab/checkout) | A "leaving home" checklist app. One item at a time, timestamped, works offline |
 
+### Writing
+
+| Article | What it covers |
+|---|---|
+| [**LLM-as-a-judge**](https://simeonfab.com/writing/llm-as-a-judge/) | How to stop AI approving its own work |
+| [**Kill criteria**](https://simeonfab.com/writing/kill-criteria/) | Decide what will make you stop before you run the test |
+| [**Feasibility risk**](https://simeonfab.com/writing/feasibility-risk/) | What to build when you don't know if the AI will work |
+| [**Grounding**](https://simeonfab.com/writing/grounding/) | Why a real quote doesn't stop AI hallucinations |
+
+All articles: [simeonfab.com/writing](https://simeonfab.com/writing/)
+
 ### How I build
 
 I write the spec, the tickets and the acceptance criteria. AI engineers (Claude Code and Codex) write the code. I review every change against the ticket and keep a decision log so scope stays honest.
